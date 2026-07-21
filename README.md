@@ -45,11 +45,18 @@ Me apasiona estructurar cada línea de código con propósito, marcarme metas cl
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📈 Actividad y Visitas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=simonlopez25&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simonlopez25&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
+  <!-- Contador de visitas dinámico para tu perfil -->
+  <a href="https://github.com/simonlopez25">
+    <img src="https://komarev.com/ghpvc/?username=simonlopez25&color=00ffcc&style=flat-square&label=VISITAS+AL+PERFIL" alt="Visitas de perfil" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- Gráfico dinámico alternativo de racha y actividad que suele fallar menos -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=simonlopez25&theme=vision_full_dark" alt="GitHub Summary Card" />
 </p>
 
 ---
