@@ -1,7 +1,12 @@
-# ¡Hola, soy Simón López! 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=¡Hola,%20soy%20Simón%20López!&fontSize=35&fontColor=fff&animation=fadeIn&fontY=38" width="100%"/>
+</div>
 
 ### 🚀 Sobre mí (About Me)
-¡Hola, soy **Simón López**! 👋 Estudiante de desarrollo de software en plena formación a través de un bootcamp. Me apasiona la tecnología, la creación de experiencias web y el uso de herramientas modernas para optimizar cada fase del desarrollo. Siempre con ganas de aprender, experimentar y construir soluciones innovadoras.
+
+¡Hola! Soy **Simón López**, estudiante de desarrollo de software en plena formación. Creo firmemente que los grandes proyectos no se construyen de la noche a la mañana, sino a base de constancia, orden y resiliencia—como **la gota que, gota a gota, termina rompiendo la roca**. 
+
+Me apasiona estructurar cada línea de código con propósito, marcarme metas claras y evolucionar cada día un poco más. Actualmente estoy expandiendo mis habilidades en el desarrollo web y explorando cómo la tecnología y la IA pueden fusionarse para crear soluciones eficientes y con impacto real.
 
 ---
 
@@ -41,8 +46,10 @@
 ---
 
 ### 📊 Estadísticas de GitHub
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=simonlopez25&show_icons=true&theme=radical" alt="GitHub Stats" />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=simonlopez25&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simonlopez25&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
 </p>
 
 ---
