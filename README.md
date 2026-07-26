@@ -22,6 +22,8 @@
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+    <!-- Insignia añadida de APIs REST y Consumo de Datos -->
+    <img src="https://img.shields.io/badge/APIs%20REST%20%7C%20JSON-005571?style=for-the-badge&logo=postman&logoColor=white" alt="APIs REST" />
   </p>
 
   #### **Despliegue, Entorno y Control de Versiones**
