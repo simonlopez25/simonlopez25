@@ -33,13 +33,20 @@
     <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   </p>
 
-  #### **Control de Versiones, Terminal y Gestión**
+  #### **Control de Versiones y Despliegue**
   <p align="center">
     <img src="https://img.shields.io/badge/Git%20Bash-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Bash" />
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
     <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  </p>
+
+  #### **Gestión de Proyectos y Metodologías**
+  <p align="center">
+    <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+    <img src="https://img.shields.io/badge/Agile%20%7C%20Scrum-FF4500?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Agile" />
+    <img src="https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Kanban" />
+    <img src="https://img.shields.io/badge/MVP%20Mindset-4CAF50?style=for-the-badge&logo=target&logoColor=white" alt="MVP" />
   </p>
 
   #### **Asistencia y Desarrollo con IA**
