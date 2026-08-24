@@ -9,28 +9,35 @@
   </p>
   
   <p align="center" style="max-width: 700px;">
-    Me apasiona estructurar cada línea de código con propósito, marcarme metas claras y evolucionar cada día un poco más. Actualmente estoy expandiendo mis habilidades en el desarrollo web y explorando cómo la tecnología y la IA pueden fusionarse para crear soluciones eficientes y con impacto real.
+    Me apasiona estructurar cada línea de código con propósito, marcarme metas claras y evolucionar cada día un poco más. Actualmente estoy expandiendo mis habilidades en el desarrollo web moderno y explorando cómo la tecnología y la IA pueden fusionarse para crear soluciones eficientes y con impacto real.
   </p>
 
   ---
 
   ### 🛠️ Tech Stack & Herramientas
 
-  #### **Lenguajes y Tecnologías Web**
+  #### **Frontend & Backend**
   <p align="center">
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-    <!-- Insignia añadida de APIs REST y Consumo de Datos -->
-    <img src="https://img.shields.io/badge/APIs%20REST%20%7C%20JSON-005571?style=for-the-badge&logo=postman&logoColor=white" alt="APIs REST" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   </p>
 
-  #### **Despliegue, Entorno y Control de Versiones**
+  #### **Bases de Datos, APIs y Pruebas**
   <p align="center">
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+    <img src="https://img.shields.io/badge/pgAdmin%20%7C%20PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL / pgAdmin" />
+    <img src="https://img.shields.io/badge/APIs%20REST-005571?style=for-the-badge&logo=json&logoColor=white" alt="APIs REST" />
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  </p>
+
+  #### **Control de Versiones, Gestión y Entorno**
+  <p align="center">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   </p>
 
